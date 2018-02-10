@@ -45,4 +45,4 @@ http://example.com
 tls cert.pem key.pem
 ```
 
-另外，在公网上使用 HTTP API 插件，请一定要配置一个较复杂的 token，以防止遭到恶意攻击。
+另外，在公网上使用 HTTP API 插件，请一定要配置一个较复杂的 `access_token`，以防止遭到恶意攻击。
